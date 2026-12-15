@@ -3,24 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brian Moscoso | Java Backend Developer</title>
-  <meta name="description" content="Web developer specializing in .NET, Java, PHP, SQL, enterprise systems, and REST APIs.">
+  <title>Brian Moscoso | Java Developer · Spring Boot</title>
+  <meta name="description" content="Brian Moscoso — Java Software Engineer specialising in Spring Boot, Hibernate, REST APIs, enterprise applications and legacy modernisation.">
+  <meta property="og:title" content="Brian Moscoso | Java Developer · Spring Boot">
+  <meta property="og:description" content="Java Software Engineer building and modernising enterprise applications with Spring Boot, Hibernate and REST APIs.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a192f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a192f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%2364ffda'%3EBM%3C/text%3E%3C/svg%3E">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg fixed-top">
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
   <div class="container">
-    <a class="navbar-brand" href="#">Brian Moscoso</a>
+    <a class="navbar-brand" href="#top"><span class="brand-mark">BM</span> Brian Moscoso</a>
 
-    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
 
@@ -29,6 +36,7 @@
         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
         <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
         <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -36,117 +44,253 @@
 </nav>
 
 <!-- HERO -->
-<section class="hero d-flex">
+<header id="top" class="hero">
   <div class="container text-center">
-    <h1>Brian Moscoso</h1>
-    <h3 class="typing mb-3"></h3>
+    <p class="hero-kicker mono">Hi, my name is</p>
+    <h1>Brian T. Moscoso</h1>
+    <h2 class="typing-wrap"><span class="typing" aria-hidden="true"></span><span class="cursor" aria-hidden="true">|</span>
+      <span class="visually-hidden">Java Developer, Spring Boot Engineer, Back-End and Full-Stack Developer</span>
+    </h2>
 
-    <p class="lead">
-      Building scalable enterprise applications & secure REST APIs
+    <p class="lead hero-lead">
+      I build and modernise enterprise applications with Java, Spring Boot and Hibernate,
+      currently helping migrate legacy JSF systems to Spring Boot at <strong>Accenture</strong>.
     </p>
 
     <div class="mt-4 d-flex justify-content-center gap-3 flex-wrap">
-      <a href="#contact" class="btn btn-custom">Contact Me</a>
-
+      <a href="#contact" class="btn btn-custom">Get in touch</a>
       <a href="Brian_Moscoso_Resume.pdf" download class="btn btn-resume">
         <i class="bi bi-download"></i> Resume
       </a>
     </div>
+
+    <div class="hero-socials mt-4">
+      <a href="https://github.com/brianmoscoso" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:moscoso.brian17@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+    </div>
   </div>
-</section>
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i class="bi bi-chevron-down"></i></a>
+</header>
+
+<main>
 
 <!-- ABOUT -->
-<section id="about" class="hidden">
-  <div class="container text-center">
-    <h2 class="section-title">About Me</h2>
-    <p class="about-text">
-      Java Software Developer specializing in scalable and secure enterprise applications using Spring Boot and Hibernate.
-      I design clean backend architectures, optimize databases, and build RESTful services that support real-world business workflows
-      across Southeast Asia.
-    </p>
+<section id="about" class="reveal">
+  <div class="container">
+    <h2 class="section-title"><span class="mono">01.</span> About Me</h2>
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7">
+        <p class="about-text">
+          I'm a Software Developer specialising in <strong>Java, Spring Boot, Hibernate, REST APIs</strong> and enterprise applications.
+          My work spans application modernisation, backend development, database integration and troubleshooting —
+          and I've supported regional stakeholders across <strong>Southeast Asia</strong>.
+        </p>
+        <p class="about-text">
+          Right now I'm a Java Software Engineer with Cynotrix Manpower Services, deployed at Accenture, where I enhance
+          Spring Boot applications, migrate legacy JSF codebases, and resolve UAT/SIT defects with stable, maintainable fixes.
+        </p>
+      </div>
+      <div class="col-lg-5">
+        <div class="row g-3">
+          <div class="col-6"><div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years building enterprise software</span></div></div>
+          <div class="col-6"><div class="stat"><span class="stat-num">SEA</span><span class="stat-label">Regional teams supported</span></div></div>
+          <div class="col-6"><div class="stat"><span class="stat-num">JSF → SB</span><span class="stat-label">Legacy modernisation</span></div></div>
+          <div class="col-6"><div class="stat"><span class="stat-num">BSIT</span><span class="stat-label">Dean's Lister</span></div></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="hidden bg-dark-alt">
-  <div class="container text-center">
-    <h2 class="section-title">Technical Skills</h2>
+<section id="skills" class="reveal bg-dark-alt">
+  <div class="container">
+    <h2 class="section-title"><span class="mono">02.</span> Technical Skills</h2>
 
-    <div>
-      <span class="skill">Java</span>
-      <span class="skill">Spring Boot</span>
-      <span class="skill">Hibernate</span>
-      <span class="skill">REST APIs</span>
-      <span class="skill">Spring Security</span>
-      <span class="skill">JWT</span>
-      <span class="skill">PHP</span>
-      <span class="skill">C#</span>
-      <span class="skill">PostgreSQL</span>
-      <span class="skill">Oracle</span>
-      <span class="skill">Bootstrap</span>
-      <span class="skill">Git</span>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="glass skill-card">
+          <h3><i class="bi bi-cup-hot"></i> Java</h3>
+          <div>
+            <span class="skill">Java</span><span class="skill">Spring Boot</span><span class="skill">Spring Framework</span>
+            <span class="skill">Spring MVC</span><span class="skill">Hibernate</span><span class="skill">REST APIs</span>
+            <span class="skill">Spring Security</span><span class="skill">JWT</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="glass skill-card">
+          <h3><i class="bi bi-code-slash"></i> Languages</h3>
+          <div><span class="skill">PHP</span><span class="skill">C# / .NET</span><span class="skill">JavaScript</span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="glass skill-card">
+          <h3><i class="bi bi-window"></i> Frontend</h3>
+          <div><span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">Bootstrap</span><span class="skill">JSF</span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-6">
+        <div class="glass skill-card">
+          <h3><i class="bi bi-database"></i> Databases</h3>
+          <div><span class="skill">PostgreSQL</span><span class="skill">Oracle</span><span class="skill">MySQL</span><span class="skill">SQL</span></div>
+        </div>
+      </div>
+      <div class="col-md-12 col-lg-6">
+        <div class="glass skill-card">
+          <h3><i class="bi bi-tools"></i> Tools</h3>
+          <div><span class="skill">Git / GitHub</span><span class="skill">Visual Studio</span><span class="skill">Mendix</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience" class="hidden">
+<section id="experience" class="reveal">
   <div class="container">
-    <h2 class="section-title text-center">Experience</h2>
+    <h2 class="section-title"><span class="mono">03.</span> Experience</h2>
 
-    <div class="glass mb-4">
-      <h5>Nexperia — Software Developer</h5>
-      <small>Oct 2023 – Present</small>
-      <ul>
-        <li>Develop enterprise systems using Java, PHP, C#, and Mendix</li>
-        <li>Design backend services & business logic</li>
-        <li>Optimize Oracle & PostgreSQL databases</li>
-        <li>Support cross-country production systems</li>
-      </ul>
+    <div class="timeline">
+
+      <article class="timeline-item">
+        <div class="glass">
+          <div class="d-flex justify-content-between flex-wrap gap-2 align-items-baseline">
+            <h3>Java Software Engineer <span class="at">@ Cynotrix Manpower Services</span></h3>
+            <span class="date mono">Apr 2026 – Present</span>
+          </div>
+          <p class="badge-current"><i class="bi bi-building"></i> Currently deployed at Accenture</p>
+          <ul>
+            <li>Enhance and maintain Java and Spring Boot enterprise applications.</li>
+            <li>Support migration of legacy JSF applications to Spring Boot.</li>
+            <li>Analyse codebases, resolve UAT/SIT defects, and implement stable solutions.</li>
+            <li>Collaborate with stakeholders on enhancement testing and delivery.</li>
+          </ul>
+          <div class="tags"><span>Java</span><span>Spring Boot</span><span>JSF</span><span>UAT/SIT</span></div>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="glass">
+          <div class="d-flex justify-content-between flex-wrap gap-2 align-items-baseline">
+            <h3>Software Developer <span class="at">@ Nexperia</span></h3>
+            <span class="date mono">Oct 2023 – Feb 2026</span>
+          </div>
+          <ul>
+            <li>Developed and maintained enterprise applications using Java, PHP, C#/.NET, and Mendix.</li>
+            <li>Built backend services, integrations, and eForms solutions.</li>
+            <li>Managed Oracle and PostgreSQL databases and optimisation efforts.</li>
+            <li>Supported regional teams across Southeast Asia and resolved production issues.</li>
+          </ul>
+          <div class="tags"><span>Java</span><span>PHP</span><span>C#/.NET</span><span>Mendix</span><span>Oracle</span><span>PostgreSQL</span></div>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="glass">
+          <div class="d-flex justify-content-between flex-wrap gap-2 align-items-baseline">
+            <h3>Freelance Java Developer <span class="at">· Project Experience</span></h3>
+            <span class="date mono">Nov 2023 – Nov 2025</span>
+          </div>
+          <ul>
+            <li>Designed backend systems using Spring Boot and Hibernate.</li>
+            <li>Built REST APIs, authentication services, CRUD modules, and reporting systems.</li>
+            <li>Implemented Spring Security and JWT authentication.</li>
+            <li>Performed performance optimisation, refactoring, and bug fixing.</li>
+          </ul>
+          <div class="tags"><span>Spring Boot</span><span>Hibernate</span><span>Spring Security</span><span>JWT</span></div>
+        </div>
+      </article>
+
     </div>
+  </div>
+</section>
 
-    <div class="glass">
-      <h5>Freelance Java Developer</h5>
-      <small>Nov 2023 – Nov 2025</small>
-      <ul>
-        <li>Built secure REST APIs with Spring Boot & Hibernate</li>
-        <li>Implemented Spring Security with JWT</li>
-        <li>Optimized performance using caching & lazy loading</li>
-      </ul>
+<!-- EDUCATION & CERTIFICATIONS -->
+<section id="education" class="reveal bg-dark-alt">
+  <div class="container">
+    <h2 class="section-title"><span class="mono">04.</span> Education &amp; Certifications</h2>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="glass h-100">
+          <h3 class="card-heading"><i class="bi bi-mortarboard"></i> Education</h3>
+          <div class="edu-item">
+            <div class="d-flex justify-content-between flex-wrap gap-2">
+              <strong>Bachelor of Science in Information Technology</strong>
+              <span class="date mono">2019 – 2023</span>
+            </div>
+            <div class="muted">Pamantasan ng Cabuyao</div>
+            <span class="pill"><i class="bi bi-award"></i> Dean's Lister</span>
+          </div>
+          <div class="edu-item">
+            <div class="d-flex justify-content-between flex-wrap gap-2">
+              <strong>Senior High School — STEM</strong>
+              <span class="date mono">2017 – 2019</span>
+            </div>
+            <div class="muted">University of Perpetual Help System DALTA</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="glass h-100">
+          <h3 class="card-heading"><i class="bi bi-patch-check"></i> Certifications</h3>
+          <ul class="cert-list">
+            <li><i class="bi bi-check2-circle"></i> Java Masterclass: The Complete Guide to Java Programming</li>
+            <li><i class="bi bi-check2-circle"></i> HTML, CSS &amp; Bootstrap Certification Course</li>
+          </ul>
+        </div>
+      </div>
     </div>
-
   </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="hidden">
+<section id="contact" class="reveal">
   <div class="container text-center">
-    <h2 class="section-title">Contact</h2>
+    <h2 class="section-title justify-content-center"><span class="mono">05.</span> Get In Touch</h2>
+    <p class="contact-intro">
+      Open to Java / Spring Boot back-end and full-stack opportunities. Whether you have a role, a project
+      or just a question, my inbox is open.
+    </p>
 
-    <p>📧 moscoso.brian17@gmail.com</p>
-    <p>📱 09456190745</p>
-    <p>📍 Cabuyao, Philippines</p>
+    <div class="row g-3 justify-content-center contact-cards">
+      <div class="col-sm-6 col-lg-3">
+        <a class="glass contact-card" href="mailto:moscoso.brian17@gmail.com">
+          <i class="bi bi-envelope"></i><span>moscoso.brian17@gmail.com</span>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a class="glass contact-card" href="tel:+639456190745">
+          <i class="bi bi-telephone"></i><span>0945 619 0745</span>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="glass contact-card">
+          <i class="bi bi-geo-alt"></i><span>Cabuyao, Laguna, Philippines</span>
+        </div>
+      </div>
+    </div>
 
-    <a href="https://linkedin.com" target="_blank" class="btn btn-custom mt-2">
-      <i class="bi bi-linkedin"></i> LinkedIn
-    </a>
-
-    <br>
-
-    <a href="Brian_Moscoso_Resume.pdf" download class="btn btn-resume mt-3">
-      <i class="bi bi-download"></i> Download Resume
-    </a>
+    <div class="mt-4 d-flex justify-content-center gap-3 flex-wrap">
+      <a href="mailto:moscoso.brian17@gmail.com" class="btn btn-custom"><i class="bi bi-send"></i> Say hello</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="btn btn-resume"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://github.com/brianmoscoso" target="_blank" rel="noopener" class="btn btn-resume"><i class="bi bi-github"></i> GitHub</a>
+      <a href="Brian_Moscoso_Resume.pdf" download class="btn btn-resume"><i class="bi bi-download"></i> Resume</a>
+    </div>
   </div>
 </section>
 
+</main>
+
 <footer>
-  © 2026 Brian Moscoso | Java Backend Developer | Built with Bootstrap & JavaScript
+  © <span id="year">2026</span> Brian Moscoso · Java Developer · Built with Bootstrap &amp; JavaScript
 </footer>
 
-<button id="topBtn">↑</button>
+<button id="topBtn" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="script.js"></script>
 </body>
-
 </html>
