@@ -160,7 +160,6 @@ section { padding: 100px 0; }
   font-size: clamp(1.6rem, 3vw, 2rem);
   margin-bottom: 48px;
 }
-.section-title .mono { color: var(--accent); font-size: 0.7em; font-weight: 400; }
 .section-title:not(.justify-content-center)::after {
   content: "";
   flex: 1;
